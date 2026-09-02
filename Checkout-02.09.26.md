@@ -1,14 +1,14 @@
 Breakdown schets > wireframes
-HTML, CSS, JS onderscheiden met kleuren
+*HTML, CSS, JS onderscheiden met kleuren
 
 **Wat is het nut van een breakdown schets?**
-Een breakdown schets helpt je te onderzoeken wat voor techniek nodig is om een ontwerp te realiseren in code.
-Je hebt een goed overzicht van wat je wilt bouwen.
-Als je alles schetst vergeet je niets toe te voegen aan je pagina.
+*Een breakdown schets helpt je te onderzoeken wat voor techniek nodig is om een ontwerp te realiseren in code.
+*Je hebt een goed overzicht van wat je wilt bouwen.
+*Als je alles schetst vergeet je niets toe te voegen aan je pagina.
 
 **Waar moet je op letten als je een breakdown schets maakt?**
-Basis niet vergeten
-Onderdelen onderscheiden (containers, headings etc)
+*Basis niet vergeten
+*Onderdelen onderscheiden (containers, headings etc)
 
 Bronnen
 *[HTML reference van MDN](https://developer.mozilla.org/en-US/docs/Web/HTML/Element)
