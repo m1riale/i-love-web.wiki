@@ -11,6 +11,7 @@ Basis niet vergeten
 Onderdelen onderscheiden (containers, headings etc)
 
 Bronnen
+*[HTML reference van MDN](https://developer.mozilla.org/en-US/docs/Web/HTML/Element)
 * [Getting started with HTML, what is HTML?](https://developer.mozilla.org/en-US/docs/Learn/Getting_started_with_the_web/HTML_basics)
 * [HTML elements reference](https://developer.mozilla.org/en-US/docs/Web/HTML/Element)
 * [HTML semantics @ YouTube](https://www.youtube.com/watch?v=bOUhq46fd5g)
